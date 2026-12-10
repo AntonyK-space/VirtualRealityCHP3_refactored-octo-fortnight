@@ -8,13 +8,15 @@
         <a-plane color="brown" position="0 0 -5" rotation="-90 0 0" width="50" height="50"></a-plane>
         <a-box id="target" position="-5 1 0" color="yellow"></a-box>
         <a-box id="target0" position="5 1 0" color="yellow"></a-box>
+        <a-box id="kitkat" position="50 5 25" color="white"></a-box>
         <!-- Challenge 1:
              Add another box on the right for the ball to collide with 
         -->
-        <a-sphere id="ball" position="0 1 0" radius="0.5"></a-sphere>
+        <a-sphere id="ball" position="0 1 0" radius="0.5"></a-sphere>\
+        <a-sphere id="hollow" position="-50 5 25" radius="5" color="purple"></a-sphere>
         <a-sky color="blue"></a-sky>
 
-        <a-camera position="0 1.6 5">
+        <a-camera position="50 1.6 75">
           <a-cursor raycaster="objects: [interact]">
             <a-text id="output" position="-1 2 -2"></a-text>
           </a-cursor>
